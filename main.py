@@ -1,7 +1,7 @@
-num = int(input("Введите число: "))
+num = int(input ("Введи число: "))
 if num > 0:
-    print("Плюс")
+    print ( "Плюс")
 elif num < 0:
-    print("Минус")
+    print ( "Минус")
 else:
-    print("Ноль")
+    print ("Ноль")
